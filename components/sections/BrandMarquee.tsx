@@ -23,6 +23,7 @@ const FIRST_X = 415; // horizontal distance of the first neighbour
 const STEP_X = 289; // extra distance for every card after it
 const STEP_Z = 200; // each card sits this much further back
 const NATIVE_WIDTH = 480; // stage is scaled when the section is narrower
+const HOVER_STEP = 70; // px of sideways mouse travel per card
 
 /** Shortest signed distance from the active index on a ring of n cards. */
 function ringOffset(i: number, active: number, n: number) {
@@ -51,6 +52,7 @@ export function BrandMarquee() {
   const root = useRef<HTMLElement>(null);
   const drag = useRef<{ x: number; moved: boolean } | null>(null);
   const wheelLock = useRef(0);
+  const hover = useRef<{ x: number | null; acc: number }>({ x: null, acc: 0 });
 
   const go = useCallback((step: number) => setActive((a) => (((a + step) % n) + n) % n), [n]);
 
@@ -90,7 +92,28 @@ export function BrandMarquee() {
     setPaused(true);
   };
   const onPointerMove = (e: React.PointerEvent) => {
-    if (drag.current && Math.abs(e.clientX - drag.current.x) > 6) drag.current.moved = true;
+    if (drag.current) {
+      if (Math.abs(e.clientX - drag.current.x) > 6) drag.current.moved = true;
+      return;
+    }
+    // Hovering mouse: every HOVER_STEP px of sideways travel moves one card.
+    if (e.pointerType !== 'mouse') return;
+    const h = hover.current;
+    if (h.x === null) {
+      h.x = e.clientX;
+      return;
+    }
+    const dx = e.clientX - h.x;
+    h.x = e.clientX;
+    if (Math.sign(dx) !== Math.sign(h.acc)) h.acc = 0;
+    h.acc += dx;
+    if (Math.abs(h.acc) >= HOVER_STEP) {
+      go(h.acc > 0 ? 1 : -1);
+      h.acc = 0;
+    }
+  };
+  const onPointerLeave = () => {
+    hover.current = { x: null, acc: 0 };
   };
   const onPointerUp = (e: React.PointerEvent) => {
     const start = drag.current;
@@ -142,6 +165,7 @@ export function BrandMarquee() {
         onPointerDown={onPointerDown}
         onPointerMove={onPointerMove}
         onPointerUp={onPointerUp}
+        onPointerLeave={onPointerLeave}
         onPointerCancel={() => {
           drag.current = null;
         }}
