@@ -115,7 +115,7 @@ export default async function HomePage({
         projects={projectItems}
       />
 
-      <BrandMarquee />
+      <BrandMarquee title={t('home.brands.title')} />
 
       <WhyUs
         label={t('home.why.label')}

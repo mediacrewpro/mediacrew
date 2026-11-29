@@ -41,7 +41,7 @@ function cardTransform(d: number) {
   return `translateX(${s * x}px) translateZ(${-STEP_Z * a}px) rotateY(${s * rot}deg)`;
 }
 
-export function BrandMarquee() {
+export function BrandMarquee({ title }: { title: string }) {
   const n = BRAND_LOGOS.length;
   const [active, setActive] = useState(0);
   const [paused, setPaused] = useState(false);
@@ -150,7 +150,7 @@ export function BrandMarquee() {
     <section
       ref={root}
       aria-roledescription="carousel"
-      aria-label="Bize güvenen markalar"
+      aria-labelledby="brands-title"
       className="relative overflow-hidden py-14 md:py-20"
       onMouseEnter={() => setPaused(true)}
       onMouseLeave={() => setPaused(false)}
@@ -159,6 +159,10 @@ export function BrandMarquee() {
         if (!e.currentTarget.contains(e.relatedTarget as Node)) setPaused(false);
       }}
     >
+      <h2 id="brands-title" className="mb-12 text-center font-mono text-label text-signal md:mb-16">
+        {title}
+      </h2>
+
       <div
         className="relative cursor-grab touch-pan-y select-none active:cursor-grabbing"
         style={{ height: CENTER.h * k }}
