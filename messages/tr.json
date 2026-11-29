@@ -2,8 +2,8 @@
   "meta": {
     "siteName": "MediaCrew",
     "home": {
-      "title": "MediaCrew — Markanızı odağa alıyoruz",
-      "description": "Reklam yönetimi, web, sosyal medya ve prodüksiyon tek çatı altında. Markanızı odağa alan yaratıcı ajans."
+      "title": "MediaCrew — Markanızın dijitaldeki tüm gücü, tek ekipte",
+      "description": "Stratejiden prodüksiyona, reklam yönetiminden dijital teknolojilere kadar markanızın büyümesi için gereken tüm süreçleri tasarlıyor, üretiyor ve yönetiyoruz."
     },
     "services": {
       "title": "Hizmetlerimiz — MediaCrew",
@@ -15,15 +15,11 @@
     },
     "projects": {
       "title": "Projeler — MediaCrew",
-      "description": "Odağa aldığımız markalar ve tamamladığımız işler."
-    },
-    "why": {
-      "title": "Neden Biz — MediaCrew",
-      "description": "Tek çatı altında ekip, kendi reji kadromuz ve ölçülebilir sonuç. Neden MediaCrew ile çalışmalısınız?"
+      "description": "İmzamızı taşıyan işler: prodüksiyon, marka, dijital ve canlı yayın projelerimiz."
     },
     "contact": {
       "title": "İletişim — MediaCrew",
-      "description": "Projenizi anlatın, bir iş günü içinde dönüş yapalım."
+      "description": "Markanızın bir sonraki adımını birlikte planlayalım. İhtiyacınızı dinleyelim, size uygun yol haritasını birlikte çıkaralım."
     },
     "team": {
       "title": "Ekibimiz — MediaCrew",
@@ -39,7 +35,6 @@
     "services": "Hizmetlerimiz",
     "about": "Hakkımızda",
     "projects": "Projeler",
-    "why": "Neden Biz?",
     "contact": "İletişim",
     "team": "Ekibimiz",
     "openMenu": "MENÜ",
@@ -49,7 +44,7 @@
     "blog": "Blog"
   },
   "hero": {
-    "question": "Neler Yapıyoruz?",
+    "question": "Markanız için neler yapabiliriz?",
     "scrollHint": "KAYDIR"
   },
   "loader": {
@@ -59,7 +54,7 @@
   "home": {
     "projects": {
       "label": "SEÇİLİ İŞLER",
-      "title": "Odağa aldığımız markalar",
+      "title": "İmzamızı taşıyan işler",
       "viewAll": "Tüm projeler",
       "items": {
         "p1": {
@@ -85,30 +80,34 @@
     },
     "why": {
       "label": "NEDEN BİZ",
-      "title": "Görünmeyen işin karşılığı",
+      "title": "Farkımız, çalışma biçimimizde.",
       "items": {
         "w1": {
-          "title": "Tek çatı altında",
-          "body": "Reklam yönetimi, web, sosyal medya ve prodüksiyon aynı ekipte. Ajanslar arası koordinasyon kaybı yok."
+          "title": "Tek ekip. Bütünleşik strateji.",
+          "body": "Reklam, sosyal medya, prodüksiyon ve teknoloji süreçlerinizi ortak bir stratejiyle yönetiyoruz. Farklı ajanslar arasında zaman, bütçe ve iletişim kaybını azaltıyoruz."
         },
         "w2": {
-          "title": "Kendi reji ekibimiz",
-          "body": "Çekimden canlı yayına kadar sahadaki ekip bizim. Taşeron zinciri yok, sorumluluk tek."
+          "title": "Kendi prodüksiyon gücümüz.",
+          "body": "Fikirden senaryoya, çekimden kurguya, canlı yayından post prodüksiyona kadar üretimin tüm aşamalarını kendi ekibimizle yönetiyoruz."
         },
         "w3": {
-          "title": "Ölçülebilir sonuç",
-          "body": "Her kampanya rakamla raporlanır. Beğeni değil, dönüşüm konuşur."
+          "title": "Yaratıcılık ve performans bir arada.",
+          "body": "Görsel kalitesi yüksek işler üretirken bu çalışmaların markanıza sağladığı erişimi, müşteri taleplerini ve ticari katkıyı takip ediyoruz."
         },
         "w4": {
-          "title": "Marka önce gelir",
-          "body": "Trend kovalamıyoruz. Markanın kendi sesini kurup onu tutarlı biçimde çoğaltıyoruz."
+          "title": "Teknolojiyle güçlenen operasyonlar.",
+          "body": "Yapay zekâ, otomasyon, veri analizi ve dijital altyapı çözümleriyle işletmenizin daha verimli çalışmasını sağlıyoruz."
+        },
+        "w5": {
+          "title": "Uzun vadeli iş ortaklığı.",
+          "body": "Markanızı, sektörünüzü ve müşterilerinizi tanıyor; bugünkü ihtiyaçlarınız kadar gelecekteki hedefleriniz için de çalışıyoruz."
         }
       }
     },
     "contact": {
       "label": "İLETİŞİM",
-      "title": "Markanızı odağa alalım",
-      "cta": "Proje başlat",
+      "title": "Markanızın geleceğini birlikte tasarlayalım.",
+      "cta": "Birlikte çalışalım",
       "mailLabel": "E-posta"
     },
     "scrollHint": "Aşağı Kaydır"
@@ -120,13 +119,13 @@
   },
   "contactPage": {
     "label": "İLETİŞİM",
-    "title": "Projenizi anlatın",
-    "intro": "Ne yapmak istediğinizi yazın, 1 iş günü içinde dönüş yapalım.",
+    "title": "Markanızın bir sonraki adımını birlikte planlayalım.",
+    "intro": "Yeni bir marka oluşturmak, mevcut işletmenizi büyütmek veya dijital süreçlerinizi daha profesyonel bir yapıya kavuşturmak istiyorsanız tanışalım. İhtiyaçlarınızı dinleyelim, markanızın potansiyelini değerlendirelim ve size uygun bir yol haritası oluşturalım. İlk adım, bir konuşma kadar yakın.",
     "name": "Ad Soyad",
     "email": "E-posta",
     "company": "Marka / Şirket",
-    "message": "Projeniz",
-    "messageHint": "Kısa bir özet yeterli: ne, kimin için, ne zaman.",
+    "message": "Neye ihtiyacınız var?",
+    "messageHint": "Kısa bir özet yeterli. Henüz net değilse de yazın, birlikte netleştirelim.",
     "optional": "opsiyonel",
     "submit": "Gönder",
     "sending": "Gönderiliyor…",
@@ -146,11 +145,11 @@
   },
   "servicesPage": {
     "label": "HİZMETLERİMİZ",
-    "title": "Dört alan, tek ekip",
+    "title": "Birbiriyle konuşan hizmetler, ortak bir hedef.",
     "intro": "Reklamdan prodüksiyona kadar her şey aynı çatı altında yürüyor. Ajanslar arasında kaybolan brief yok.",
     "countLabel": "hizmet",
     "cardCta": "İncele",
-    "carouselCta": "Daha fazla hizmet için tıklayın",
+    "carouselCta": "Tüm hizmetlerimizi keşfedin",
     "scrollHint": "KAYDIR"
   },
   "services": {
@@ -209,7 +208,7 @@
   "serviceDetail": {
     "google-seo": {
       "title": "Google SEO",
-      "tagline": "Aramada ilk sayfada, doğru kelimelerde",
+      "tagline": "Müşterileriniz sizi aradığında karşılarına çıkın.",
       "intro": "Müşterileriniz sizi Google'da ararken bulmalı. Teknik altyapıdan içerik stratejisine kadar sitenizi arama motorları için baştan sona optimize ediyor, doğru anahtar kelimelerde kalıcı görünürlük kuruyoruz.",
       "points": [
         "Teknik SEO denetimi ve site hızı optimizasyonu",
@@ -219,7 +218,7 @@
     },
     "meta-reklamlari": {
       "title": "Meta Reklamları",
-      "tagline": "Facebook ve Instagram'da hedefli erişim",
+      "tagline": "Reklam bütçenizi yeni müşteri fırsatlarına dönüştürün.",
       "intro": "Meta'nın reklam ekosistemini doğru kitleye, doğru bütçeyle kullanıyoruz. Kampanya kurgusundan görsel üretime kadar her adımı yönetip harcadığınız her lirayı ölçülebilir sonuca çeviriyoruz.",
       "points": [
         "Kitle segmentasyonu ve piksel kurulumu",
@@ -229,7 +228,7 @@
     },
     "tiktok-reklamlari": {
       "title": "TikTok Reklamları",
-      "tagline": "Genç kitlenin akışında öne çıkın",
+      "tagline": "Dikkatin yoğunlaştığı yerde markanızla yer alın.",
       "intro": "TikTok'un doğasına uygun, reklam gibi durmayan reklamlar üretiyoruz. Platformun trendlerini markanızın diline çevirip organik hissi bozmadan performans kampanyaları kuruyoruz.",
       "points": [
         "Platforma özel dikey video kurgusu",
@@ -239,7 +238,7 @@
     },
     "youtube-reklamlari": {
       "title": "YouTube Reklamları",
-      "tagline": "İzlenme değil, sonuç getiren video reklam",
+      "tagline": "İzlenen içeriklerden hatırlanan markalara.",
       "intro": "YouTube'da doğru formatı doğru izleyiciye ulaştırıyoruz. Atlanabilir reklamlardan bumper'lara kadar her formatı, marka hikâyenizi ilk saniyede yakalayacak şekilde kurguluyoruz.",
       "points": [
         "Reklam formatı ve hedefleme stratejisi",
@@ -249,7 +248,7 @@
     },
     "web-tasarimi": {
       "title": "Web Tasarımı",
-      "tagline": "Markanızı yansıtan, dönüşüm getiren site",
+      "tagline": "Markanızın dijitaldeki en güçlü temsilcisi.",
       "intro": "Şablon değil, markanıza özel tasarlanmış web deneyimleri kuruyoruz. Hızlı, mobil uyumlu ve arama motoru dostu; ziyaretçiyi müşteriye çeviren akışlarla.",
       "points": [
         "Özel tasarım ve responsive geliştirme",
@@ -259,7 +258,7 @@
     },
     "web-otomasyonlari": {
       "title": "Web Otomasyonları",
-      "tagline": "Tekrarlayan işleri sisteme devredin",
+      "tagline": "İşletmeniz için çalışmaya devam eden sistemler.",
       "intro": "Form, e-posta, randevu, ödeme ve raporlama gibi süreçleri birbirine bağlayıp elle yapılan işi otomatiğe alıyoruz. Ekibiniz operasyonla değil, işin kendisiyle uğraşır.",
       "points": [
         "Süreç analizi ve otomasyon tasarımı",
@@ -269,7 +268,7 @@
     },
     "crm": {
       "title": "CRM",
-      "tagline": "Her müşteri adayı takipte kalsın",
+      "tagline": "Müşteri ilişkilerinizi yönetilebilir bir sisteme dönüştürün.",
       "intro": "Müşteri ilişkilerinizi dağınık tablolardan tek bir sisteme taşıyoruz. Satış hunisini, takip adımlarını ve raporları kurup hiçbir fırsatın kaybolmamasını sağlıyoruz.",
       "points": [
         "CRM kurulumu ve veri aktarımı",
@@ -279,7 +278,7 @@
     },
     "yapay-zeka": {
       "title": "Yapay Zeka",
-      "tagline": "Yapay zekayı işinize entegre edin",
+      "tagline": "Teknolojiyi işletmenizin rekabet avantajına dönüştürün.",
       "intro": "İçerik üretiminden müşteri hizmetlerine kadar yapay zekayı işinizin gerçek ihtiyaçlarına göre uyarlıyoruz. Hazır bir araç değil, sürecinize oturan bir çözüm kuruyoruz.",
       "points": [
         "İhtiyaç analizi ve çözüm tasarımı",
@@ -289,7 +288,7 @@
     },
     "sosyal-medya": {
       "title": "Sosyal Medya",
-      "tagline": "Tutarlı, planlı, markanıza ait bir ses",
+      "tagline": "Markanızın sesini duyurmanın ötesinde, değerini hissettirin.",
       "intro": "Sosyal medya hesaplarınızı içerik planından topluluk yönetimine kadar baştan sona yürütüyoruz. Trend kovalamak yerine markanızın kendi sesini kurup düzenli çoğaltıyoruz.",
       "points": [
         "Aylık içerik planı ve takvim",
@@ -299,7 +298,7 @@
     },
     "reklam-filmi": {
       "title": "Reklam Filmi",
-      "tagline": "Markanızı anlatan sinematik hikâye",
+      "tagline": "Markanızın hikâyesini sinemanın gücüyle anlatın.",
       "intro": "Konseptten kurguya kendi reji ekibimizle reklam filmleri üretiyoruz. Senaryo, çekim ve post prodüksiyon aynı çatı altında; taşeron zinciri yok, sonuç tutarlı.",
       "points": [
         "Konsept ve senaryo geliştirme",
@@ -309,7 +308,7 @@
     },
     "video-cekimi": {
       "title": "Video Çekimi",
-      "tagline": "Her mecra için profesyonel görüntü",
+      "tagline": "İzleyicinin dikkatini kalıcı bir marka algısına dönüştürün.",
       "intro": "Tanıtım, ürün, etkinlik ya da sosyal medya; ihtiyacınıza uygun video içeriklerini profesyonel ekipmanla çekiyoruz. Sahadaki ekip bizim, sorumluluk tek.",
       "points": [
         "Çok kameralı profesyonel çekim",
@@ -319,7 +318,7 @@
     },
     "fotograf-cekimi": {
       "title": "Fotoğraf Çekimi",
-      "tagline": "Markanızı doğru kadrajda gösterin",
+      "tagline": "Markanızın kalitesi ilk bakışta hissedilsin.",
       "intro": "Ürün, mekân, kurumsal ve etkinlik fotoğrafçılığını stüdyo kalitesinde sunuyoruz. Her kareyi markanızın görsel diline uygun kurgulayıp rötuşluyoruz.",
       "points": [
         "Ürün ve kurumsal çekim",
@@ -339,7 +338,7 @@
     },
     "reji-hizmeti": {
       "title": "Reji Hizmeti",
-      "tagline": "Canlı yayın ve çok kameralı reji",
+      "tagline": "Canlı prodüksiyonun tüm kontrolü tek ekipte.",
       "intro": "Etkinlik, lansman ve canlı yayınlarınızı kendi reji kadromuzla yönetiyoruz. Çok kameralı kurulum, anlık kurgu ve yayın akışı tek elden.",
       "points": [
         "Çok kameralı reji kurulumu",
@@ -384,13 +383,13 @@
     "intro": "Klasik reklam ajanslarının yaptığı işlerin aksine; işletmelerin dijital ortağı olmak için var olduk. Temel hedefimiz, birlikte çalıştığımız markaları büyütmek ve bu büyümeyi gerçek kazanca dönüştürmek.",
     "vision": {
       "label": "Vizyon",
-      "title": "Onlar büyürse, biz büyürüz.",
-      "body": "Dijital ortaklarımız büyümeli ki biz de büyüyebilelim. Bir işletme bizim sayemizde büyüyorsa, bizim de bu işte başarılı olduğumuz ortaya çıkar. Onların başarısı, doğrudan bizim başarımızdır."
+      "title": "Başarımızın ölçüsü, birlikte büyüdüğümüz markalardır.",
+      "body": "İş ortaklarımızın sektörlerinde daha güçlü, daha değerli ve daha rekabetçi markalara dönüşmesini sağlamak; yaratıcı iletişimi ve teknolojiyi sürdürülebilir büyümenin bir parçası hâline getirmek."
     },
     "mission": {
       "label": "Misyon",
-      "title": "En iyi işi, en sessiz şekilde.",
-      "body": "Bir markanın PR'ını en iyi şekilde yönetmek, aslında kendi PR'ımızı da en iyi şekilde yapmak demektir. Markanızın dijitalini öyle yönetiriz ki, sonuçlar bizim yerimize konuşur."
+      "title": "Sonuçlarımız, bizim yerimize konuşsun.",
+      "body": "Markaların dijital dünyadaki tüm ihtiyaçlarını ortak bir stratejiyle yönetmek, kaynaklarını verimli kullanmak ve ürettiğimiz çalışmaları ölçülebilir ticari değere dönüştürmek. En güçlü referansımız, birlikte çalıştığımız markaların başarısıdır."
     },
     "quote": "“Sizin dijital operasyonlarınızı kim yönetiyor? Gerçekten çok iyi.”",
     "quoteCaption": "Bir müşterimize bu soru sorulduğunda bizi işaret etmesi — en büyük referansımız.",
@@ -447,38 +446,46 @@
   },
   "aboutPage": {
     "label": "Hakkımızda",
-    "heading": "Biz Media Crew'uz. Adımızda “ekip” olması tesadüf değil — bu iş tek başına yapılmıyor.",
-    "intro": "Bir markanın kamerayla, bir başkasının tek bir Instagram postuyla anlatılması gerekiyor. Kimi zaman ikisi birden. Biz de tam bu yüzden işi parçalara bölmüyoruz: fikir, çekim, kurgu, tasarım, reklam yönetimi ve sosyal medya — hepsi aynı masada, aynı ekiple.",
+    "heading": "Bir markanın dijitaldeki bütün hikâyesini yönetiyoruz.",
+    "intro": "Media Crew Production; yaratıcı stratejiyi, profesyonel prodüksiyonu, dijital pazarlamayı ve teknolojiyi aynı çatı altında buluşturan bağımsız bir iletişim ve prodüksiyon ekibidir. Markaların nasıl göründüğü, nasıl algılandığı, kime ulaştığı ve bu iletişimin nasıl bir ticari değere dönüştüğü üzerine çalışıyoruz.",
     "do": {
       "title": "Ne yapıyoruz?",
-      "body": "Reklam filmi ve tanıtım videosu çekiyoruz. Sosyal medya hesaplarını içerikten yorumlara kadar biz yönetiyoruz. Meta ve Google tarafında reklamları kuruyor, bütçeyi boşa harcamadan takip ediyoruz. Marka kimliği, logo, kurumsal tasarım — hepsi kapsam içinde. Fotoğraf çekiminden drone görüntüsüne, web sitesinden e-ticaret altyapısına kadar uzanıyoruz."
+      "body": "Bir reklam filminin ilk senaryosundan sosyal medya stratejisine, reklam kampanyalarından web altyapısına, canlı yayınlardan yapay zekâ destekli otomasyonlara kadar tüm süreçleri bütünleşik bir yaklaşımla yönetiyoruz. Kendi prodüksiyon ekibimiz ve teknik altyapımızla fikirleri gerçeğe dönüştürüyor, yaratıcı kararlarımızı verilerle destekliyoruz."
     },
     "how": {
-      "title": "Nasıl çalışıyoruz?",
+      "title": "Fikirden sonuca, birlikte.",
       "steps": [
         {
-          "lead": "Önce dinliyoruz.",
-          "body": "Herkese aynı şablonu uygulamak kolay olurdu ama işe yaramıyor. Bir kafeyle bir inşaat firmasının hedefi de dili de aynı değil. Biz de sıfırdan başlıyoruz: siz ne satıyorsunuz, kime satıyorsunuz, neyi anlatamıyorsunuz?"
+          "lead": "Keşif ve analiz.",
+          "body": "Markanızı, sektörünüzü, rakiplerinizi ve hedef kitlenizi analiz ediyoruz."
         },
         {
-          "lead": "Sonra üretiyoruz.",
-          "body": "Hızlı, ama acele etmeden."
+          "lead": "Strateji.",
+          "body": "İşletmenizin hedeflerine uygun iletişim, üretim ve reklam planını oluşturuyoruz."
         },
         {
-          "lead": "Ve rakamlara bakıyoruz.",
-          "body": "Güzel görünen ama sonuç getirmeyen işe “iyi iş” demiyoruz. Neyin çalıştığını, neyin çalışmadığını size açık açık söylüyoruz."
+          "lead": "Üretim.",
+          "body": "Profesyonel çekim, tasarım, yazılım ve içerik üretim süreçlerini gerçekleştiriyoruz."
+        },
+        {
+          "lead": "Yayın ve yönetim.",
+          "body": "İçerikleri ve kampanyaları doğru mecralarda hedef kitlenizle buluşturuyoruz."
+        },
+        {
+          "lead": "Ölçüm ve gelişim.",
+          "body": "Sonuçları analiz ediyor, stratejimizi elde ettiğimiz verilere göre geliştiriyoruz."
         }
       ]
     },
     "why": {
       "title": "Neden biz?",
       "reasons": [
-        "Çünkü tek numara arayan bir ekip değiliz.",
-        "Çünkü mesaj attığınızda cevap alıyorsunuz.",
-        "Çünkü işin sonunda ortaya çıkan şeyi biz de beğenmek istiyoruz."
+        "Çünkü stratejiden prodüksiyona, reklamdan teknolojiye tüm süreç tek ekipte.",
+        "Çünkü yaratıcı kararlarımızı verilerle destekliyoruz.",
+        "Çünkü bir markanın dijital başarısı, birbirinden bağımsız çalışmaların toplamından çok daha fazlasıdır."
       ],
-      "closing": "Aklınızda bir fikir varsa, hâlâ ham haldeyken konuşalım. En iyi işler orada çıkıyor.",
-      "cta": "İletişime geçin"
+      "closing": "Biz bu bütünlüğü kurmak için varız. Aklınızda bir fikir varsa, hâlâ ham haldeyken konuşalım.",
+      "cta": "Birlikte çalışalım"
     }
   },
   "projectDetail": {

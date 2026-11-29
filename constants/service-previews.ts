@@ -31,8 +31,8 @@ export const SERVICE_PREVIEWS: Record<string, ServicePreview> = {
     motif: 'graph',
     frame: 'browser',
     desc: {
-      tr: 'Organik görünürlüğü ölçülebilir sıralama artışına çeviriyoruz.',
-      en: 'We turn organic visibility into measurable ranking growth.',
+      tr: 'Müşterileriniz sizi aradığında karşılarına çıkın.',
+      en: 'Be there when customers search for you.',
     },
     metrics: [
       { value: '+312%', label: { tr: 'Organik trafik', en: 'Organic traffic' } },
@@ -45,8 +45,8 @@ export const SERVICE_PREVIEWS: Record<string, ServicePreview> = {
     motif: 'graph',
     frame: 'browser',
     desc: {
-      tr: 'Facebook ve Instagram kampanyalarını ROAS için optimize ediyoruz.',
-      en: 'Facebook & Instagram campaigns optimised for ROAS.',
+      tr: 'Reklam bütçenizi yeni müşteri fırsatlarına dönüştürün.',
+      en: 'Turn your ad budget into new customer opportunities.',
     },
     metrics: [
       { value: '4.8x', label: { tr: 'ROAS', en: 'ROAS' } },
@@ -59,8 +59,8 @@ export const SERVICE_PREVIEWS: Record<string, ServicePreview> = {
     motif: 'graph',
     frame: 'phone',
     desc: {
-      tr: 'Hızlı, dikey ve yüksek etkileşimli TikTok reklam kurgusu.',
-      en: 'Fast, vertical, high-engagement TikTok ad creative.',
+      tr: 'Dikkatin yoğunlaştığı yerde markanızla yer alın.',
+      en: 'Put your brand where attention lives.',
     },
     metrics: [
       { value: '1.9M', label: { tr: 'Gösterim', en: 'Impressions' } },
@@ -73,8 +73,8 @@ export const SERVICE_PREVIEWS: Record<string, ServicePreview> = {
     motif: 'graph',
     frame: 'browser',
     desc: {
-      tr: 'Video kampanyalarını izlenme ve dönüşüm için ölçekliyoruz.',
-      en: 'Video campaigns scaled for watch time and conversion.',
+      tr: 'İzlenen içeriklerden hatırlanan markalara.',
+      en: 'From watched content to remembered brands.',
     },
     metrics: [
       { value: '820K', label: { tr: 'İzlenme', en: 'Views' } },
@@ -89,8 +89,8 @@ export const SERVICE_PREVIEWS: Record<string, ServicePreview> = {
     motif: 'nodes',
     frame: 'browser',
     desc: {
-      tr: 'Ödüllü estetikte, hızlı ve dönüşüm odaklı web deneyimleri.',
-      en: 'Award-grade, fast, conversion-focused web experiences.',
+      tr: 'Markanızın dijitaldeki en güçlü temsilcisi.',
+      en: 'Your brand\'s strongest representative online.',
     },
     metrics: [
       { value: '98', label: { tr: 'Performans', en: 'Performance' } },
@@ -103,8 +103,8 @@ export const SERVICE_PREVIEWS: Record<string, ServicePreview> = {
     motif: 'pipeline',
     frame: 'browser',
     desc: {
-      tr: 'Müşteri hattını uçtan uca yöneten sade SaaS panelleri.',
-      en: 'Clean SaaS dashboards that run the full customer pipeline.',
+      tr: 'Müşteri ilişkilerinizi yönetilebilir bir sisteme dönüştürün.',
+      en: 'Turn customer relationships into a manageable system.',
     },
     metrics: [
       { value: '+27%', label: { tr: 'Dönüşüm', en: 'Conversion' } },
@@ -117,8 +117,8 @@ export const SERVICE_PREVIEWS: Record<string, ServicePreview> = {
     motif: 'nodes',
     frame: 'browser',
     desc: {
-      tr: 'Yapay zekâ destekli, bağlı iş akışları ve otomasyonlar.',
-      en: 'AI-assisted, connected workflows and automations.',
+      tr: 'İşletmeniz için çalışmaya devam eden sistemler.',
+      en: 'Systems that keep working for your business.',
     },
     metrics: [
       { value: '24/7', label: { tr: 'Çalışma', en: 'Uptime' } },
@@ -191,8 +191,8 @@ export const SERVICE_PREVIEWS: Record<string, ServicePreview> = {
     motif: 'camera',
     frame: 'plain',
     desc: {
-      tr: 'Sinematik ışık ve alan derinliğiyle marka fotoğrafçılığı.',
-      en: 'Brand photography with cinematic light and depth of field.',
+      tr: 'Markanızın kalitesi ilk bakışta hissedilsin.',
+      en: 'Let your brand\'s quality show at first glance.',
     },
     metrics: [
       { value: '4K', label: { tr: 'Çözünürlük', en: 'Resolution' } },
@@ -205,8 +205,8 @@ export const SERVICE_PREVIEWS: Record<string, ServicePreview> = {
     motif: 'film',
     frame: 'plain',
     desc: {
-      tr: 'Senaryodan renk düzenlemeye tam prodüksiyon reklam filmi.',
-      en: 'Full-production commercial film, script to colour grade.',
+      tr: 'Markanızın hikâyesini sinemanın gücüyle anlatın.',
+      en: 'Tell your brand\'s story with the power of cinema.',
     },
     metrics: [
       { value: '6K', label: { tr: 'Kamera', en: 'Camera' } },
@@ -219,8 +219,8 @@ export const SERVICE_PREVIEWS: Record<string, ServicePreview> = {
     motif: 'film',
     frame: 'plain',
     desc: {
-      tr: 'İçeriği besleyen sinematik video çekimleri ve kurgu.',
-      en: 'Cinematic video shoots and editing that feed your content.',
+      tr: 'İzleyicinin dikkatini kalıcı bir marka algısına dönüştürün.',
+      en: 'Turn viewer attention into a lasting brand perception.',
     },
     metrics: [
       { value: '4K', label: { tr: 'Kalite', en: 'Quality' } },
@@ -233,8 +233,8 @@ export const SERVICE_PREVIEWS: Record<string, ServicePreview> = {
     motif: 'film',
     frame: 'plain',
     desc: {
-      tr: 'Konser, etkinlik ve yayınlar için canlı reji hizmeti.',
-      en: 'Live direction for concerts, events and broadcasts.',
+      tr: 'Canlı prodüksiyonun tüm kontrolü tek ekipte.',
+      en: 'Full control of live production, in one team.',
     },
     metrics: [
       { value: 'Multi', label: { tr: 'Kamera', en: 'Camera' } },
@@ -261,8 +261,8 @@ export const SERVICE_PREVIEWS: Record<string, ServicePreview> = {
     motif: 'film',
     frame: 'browser',
     desc: {
-      tr: 'Çok kameralı, kesintisiz canlı yayın prodüksiyonu.',
-      en: 'Multi-camera, uninterrupted live-stream production.',
+      tr: 'Anı, profesyonel bir yayın deneyimine dönüştürün.',
+      en: 'Turn the moment into a professional broadcast experience.',
     },
     metrics: [
       { value: '1080p', label: { tr: 'Akış', en: 'Stream' } },
@@ -289,8 +289,8 @@ export const SERVICE_PREVIEWS: Record<string, ServicePreview> = {
     motif: 'camera',
     frame: 'plain',
     desc: {
-      tr: 'Havadan sinematik çekimlerle ölçek ve derinlik.',
-      en: 'Scale and depth from cinematic aerial footage.',
+      tr: 'Markanıza farklı bir perspektif kazandırın.',
+      en: 'Give your brand a new perspective.',
     },
     metrics: [
       { value: '120m', label: { tr: 'İrtifa', en: 'Altitude' } },
@@ -303,8 +303,8 @@ export const SERVICE_PREVIEWS: Record<string, ServicePreview> = {
     motif: 'nodes',
     frame: 'phone',
     desc: {
-      tr: 'Doğru yaratıcılarla eşleşen, ölçülebilir influencer PR.',
-      en: 'Measurable influencer PR matched with the right creators.',
+      tr: 'Markanızı doğru insanların sesiyle buluşturun.',
+      en: 'Connect your brand with the right voices.',
     },
     metrics: [
       { value: '120+', label: { tr: 'Yaratıcı', en: 'Creators' } },
@@ -317,8 +317,8 @@ export const SERVICE_PREVIEWS: Record<string, ServicePreview> = {
     motif: 'nodes',
     frame: 'browser',
     desc: {
-      tr: 'Konumlandırmadan sese, uçtan uca marka yönetimi.',
-      en: 'End-to-end brand management, positioning to voice.',
+      tr: 'Markanızın bugününü yönetiyor, geleceğini tasarlıyoruz.',
+      en: 'We manage your brand\'s present and design its future.',
     },
     metrics: [
       { value: '360°', label: { tr: 'Strateji', en: 'Strategy' } },
@@ -331,8 +331,8 @@ export const SERVICE_PREVIEWS: Record<string, ServicePreview> = {
     motif: 'nodes',
     frame: 'browser',
     desc: {
-      tr: 'Logo, sistem ve kurallarıyla tutarlı kurumsal kimlik.',
-      en: 'Consistent corporate identity: logo, system and guidelines.',
+      tr: 'Markanız konuşmadan önce kimliğiniz konuşur.',
+      en: 'Your identity speaks before your brand does.',
     },
     metrics: [
       { value: 'Kit', label: { tr: 'Sistem', en: 'System' } },
@@ -345,8 +345,8 @@ export const SERVICE_PREVIEWS: Record<string, ServicePreview> = {
     motif: 'nodes',
     frame: 'browser',
     desc: {
-      tr: 'Kampanyaları taşıyan çarpıcı grafik tasarım üretimi.',
-      en: 'Striking graphic design that carries campaigns.',
+      tr: 'Markanızın görsel dilini güçlendirin.',
+      en: 'Strengthen your brand\'s visual language.',
     },
     metrics: [
       { value: 'Vector', label: { tr: 'Format', en: 'Format' } },

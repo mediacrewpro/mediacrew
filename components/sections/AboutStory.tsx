@@ -7,6 +7,13 @@ import { AuroraButton } from '@/components/ui/AuroraButton';
 
 const EASE = 'power3.out';
 
+/** Column span on the 6-column grid: three per row, a short last row stretches. */
+function stepSpan(i: number, count: number) {
+  const rem = count % 3;
+  if (rem === 0 || i < count - rem) return 'md:col-span-2';
+  return rem === 2 ? 'md:col-span-3' : 'md:col-span-6';
+}
+
 /**
  * The About page — Media Crew's own story, in its own voice. Editorial rhythm:
  * a lead statement, then "what / how / why" as their own beats. Copy lives in
@@ -14,6 +21,7 @@ const EASE = 'power3.out';
  */
 export function AboutStory() {
   const t = useTranslations('aboutPage');
+  const tVM = useTranslations('about');
   const root = useRef<HTMLElement>(null);
 
   const steps = t.raw('how.steps') as { lead: string; body: string }[];
@@ -86,17 +94,38 @@ export function AboutStory() {
         </div>
       </section>
 
-      {/* Nasıl çalışıyoruz? — three beats */}
+      {/* Vizyon & Misyon (moved here from the retired Neden Biz page) */}
+      <section className="px-6 pb-20 md:px-16 md:pb-28">
+        <div className="mx-auto grid max-w-6xl gap-px overflow-hidden rounded-lg bg-petrol/25 md:grid-cols-2">
+          {(['vision', 'mission'] as const).map((key) => (
+            <article
+              key={key}
+              data-reveal
+              className="group bg-void p-10 text-center transition-colors duration-500 hover:bg-abyss/40 md:p-14"
+            >
+              <span className="font-mono text-label text-signal">{tVM(`${key}.label`)}</span>
+              <h2 className="mx-auto mt-6 max-w-[22ch] text-2xl font-medium leading-tight tracking-tight text-light transition-colors duration-300 group-hover:text-neon md:text-3xl">
+                {tVM(`${key}.title`)}
+              </h2>
+              <p className="mx-auto mt-5 max-w-[46ch] text-base leading-relaxed text-light/55">
+                {tVM(`${key}.body`)}
+              </p>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      {/* Nasıl çalışıyoruz? — rows of three; a short last row stretches to fill */}
       <section className="border-y border-petrol/25 bg-abyss/20 px-6 py-24 md:px-16 md:py-32">
         <h2 data-reveal className="text-title mb-14 text-center text-light md:mb-20">
           {t('how.title')}
         </h2>
-        <div className="mx-auto grid max-w-6xl gap-px overflow-hidden rounded-lg bg-petrol/25 md:grid-cols-3">
+        <div className="mx-auto grid max-w-6xl gap-px overflow-hidden rounded-lg bg-petrol/25 md:grid-cols-6">
           {steps.map((step, i) => (
             <article
               key={i}
               data-reveal
-              className="flex flex-col bg-void p-8 text-center md:p-10"
+              className={`flex flex-col bg-void p-8 text-center md:p-10 ${stepSpan(i, steps.length)}`}
             >
               <span className="mx-auto font-mono text-label text-signal">
                 {String(i + 1).padStart(2, '0')}

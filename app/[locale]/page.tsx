@@ -80,7 +80,7 @@ export default async function HomePage({
     .slice(0, 6)
     .map((c) => ({ key: c.slug, title: c.name, items: [], image: c.image }));
 
-  const whyItems: WhyItem[] = (['w1', 'w2', 'w3', 'w4'] as const).map((key) => ({
+  const whyItems: WhyItem[] = (['w1', 'w2', 'w3', 'w4', 'w5'] as const).map((key) => ({
     key,
     title: t(`home.why.items.${key}.title`),
     body: t(`home.why.items.${key}.body`),

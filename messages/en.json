@@ -2,8 +2,8 @@
   "meta": {
     "siteName": "MediaCrew",
     "home": {
-      "title": "MediaCrew — We bring your brand into focus",
-      "description": "Advertising, web, social media and production under one roof. The creative agency that brings your brand into focus."
+      "title": "MediaCrew — Your brand's full digital power, in one team",
+      "description": "From strategy to production, from ad management to digital technology, we design, produce and run everything your brand needs to grow."
     },
     "services": {
       "title": "Services — MediaCrew",
@@ -15,15 +15,11 @@
     },
     "projects": {
       "title": "Projects — MediaCrew",
-      "description": "The brands we brought into focus and the work we've delivered."
-    },
-    "why": {
-      "title": "Why Us — MediaCrew",
-      "description": "One team under one roof, our own production crew, measurable results. Why work with MediaCrew."
+      "description": "Work that carries our signature: production, brand, digital and live broadcast projects."
     },
     "contact": {
       "title": "Contact — MediaCrew",
-      "description": "Tell us about your project and we'll come back within one business day."
+      "description": "Let's plan your brand's next step together. We'll listen to what you need and map out the right path with you."
     },
     "team": {
       "title": "Team — MediaCrew",
@@ -39,7 +35,6 @@
     "services": "Services",
     "about": "About",
     "projects": "Projects",
-    "why": "Why Us?",
     "contact": "Contact",
     "team": "Team",
     "openMenu": "MENU",
@@ -49,7 +44,7 @@
     "blog": "Blog"
   },
   "hero": {
-    "question": "What We Do",
+    "question": "What can we do for your brand?",
     "scrollHint": "SCROLL"
   },
   "loader": {
@@ -59,7 +54,7 @@
   "home": {
     "projects": {
       "label": "SELECTED WORK",
-      "title": "Brands we brought into focus",
+      "title": "Work that carries our signature",
       "viewAll": "All projects",
       "items": {
         "p1": {
@@ -85,30 +80,34 @@
     },
     "why": {
       "label": "WHY US",
-      "title": "The work you don't see",
+      "title": "Our difference is in how we work.",
       "items": {
         "w1": {
-          "title": "One roof",
-          "body": "Advertising, web, social and production in the same team. Nothing gets lost between agencies."
+          "title": "One team. One integrated strategy.",
+          "body": "We run your advertising, social media, production and technology under a single strategy, cutting the time, budget and communication lost between separate agencies."
         },
         "w2": {
-          "title": "Our own crew",
-          "body": "From the shoot to the live broadcast, the people on set are ours. No subcontractor chain, one line of responsibility."
+          "title": "Our own production power.",
+          "body": "From idea to script, shoot to edit, live broadcast to post-production, our own team handles every stage of production."
         },
         "w3": {
-          "title": "Measurable outcomes",
-          "body": "Every campaign is reported in numbers. Conversions talk, not likes."
+          "title": "Creativity and performance, together.",
+          "body": "While producing high-quality visual work, we track the reach, customer enquiries and commercial impact it brings your brand."
         },
         "w4": {
-          "title": "Brand before trend",
-          "body": "We don't chase formats. We find the brand's own voice and repeat it consistently."
+          "title": "Operations powered by technology.",
+          "body": "With AI, automation, data analysis and digital infrastructure, we help your business run more efficiently."
+        },
+        "w5": {
+          "title": "A long-term partnership.",
+          "body": "We get to know your brand, your industry and your customers, and work for your future goals as much as today's needs."
         }
       }
     },
     "contact": {
       "label": "CONTACT",
-      "title": "Let's bring your brand into focus",
-      "cta": "Start a project",
+      "title": "Let's design your brand's future together.",
+      "cta": "Let's work together",
       "mailLabel": "Email"
     },
     "scrollHint": "Scroll Down"
@@ -120,13 +119,13 @@
   },
   "contactPage": {
     "label": "CONTACT",
-    "title": "Tell us about your project",
-    "intro": "Write what you want to make and we'll come back within one business day.",
+    "title": "Let's plan your brand's next step together.",
+    "intro": "Whether you want to build a new brand, grow your business or put your digital processes on a more professional footing, let's meet. We'll listen to your needs, assess your brand's potential and map out the right path for you. The first step is just a conversation away.",
     "name": "Full name",
     "email": "Email",
     "company": "Brand / Company",
-    "message": "Your project",
-    "messageHint": "A short summary is enough: what, for whom, by when.",
+    "message": "What do you need?",
+    "messageHint": "A short summary is enough. If it isn't clear yet, write anyway — we'll shape it together.",
     "optional": "optional",
     "submit": "Send",
     "sending": "Sending…",
@@ -146,11 +145,11 @@
   },
   "servicesPage": {
     "label": "SERVICES",
-    "title": "Four disciplines, one crew",
+    "title": "Services that talk to each other, one shared goal.",
     "intro": "From advertising to production, everything runs under one roof. No brief gets lost between agencies.",
     "countLabel": "services",
     "cardCta": "Explore",
-    "carouselCta": "Click for more services",
+    "carouselCta": "Explore all our services",
     "scrollHint": "SCROLL"
   },
   "services": {
@@ -209,7 +208,7 @@
   "serviceDetail": {
     "google-seo": {
       "title": "Google SEO",
-      "tagline": "First page, on the right keywords",
+      "tagline": "Be there when customers search for you.",
       "intro": "Your customers should find you when they search on Google. From technical foundations to content strategy, we optimize your site end to end for search engines and build lasting visibility on the keywords that matter.",
       "points": [
         "Technical SEO audit and site-speed optimization",
@@ -219,7 +218,7 @@
     },
     "meta-reklamlari": {
       "title": "Meta Ads",
-      "tagline": "Targeted reach on Facebook and Instagram",
+      "tagline": "Turn your ad budget into new customer opportunities.",
       "intro": "We put Meta's ad ecosystem to work for the right audience at the right budget. From campaign setup to creative production, we manage every step and turn every dollar into a measurable result.",
       "points": [
         "Audience segmentation and pixel setup",
@@ -229,7 +228,7 @@
     },
     "tiktok-reklamlari": {
       "title": "TikTok Ads",
-      "tagline": "Stand out in a younger audience's feed",
+      "tagline": "Put your brand where attention lives.",
       "intro": "We make ads that fit TikTok's nature and don't feel like ads. We translate the platform's trends into your brand's voice and run performance campaigns without breaking the organic feel.",
       "points": [
         "Platform-native vertical video",
@@ -239,7 +238,7 @@
     },
     "youtube-reklamlari": {
       "title": "YouTube Ads",
-      "tagline": "Video ads built for results, not just views",
+      "tagline": "From watched content to remembered brands.",
       "intro": "We get the right format in front of the right viewer on YouTube. From skippable ads to bumpers, we craft every format to capture your brand story in the first second.",
       "points": [
         "Ad format and targeting strategy",
@@ -249,7 +248,7 @@
     },
     "web-tasarimi": {
       "title": "Web Design",
-      "tagline": "A site that reflects your brand and converts",
+      "tagline": "Your brand's strongest representative online.",
       "intro": "Not templates — web experiences designed specifically for your brand. Fast, mobile-friendly and search-engine ready, with flows that turn visitors into customers.",
       "points": [
         "Custom design and responsive development",
@@ -259,7 +258,7 @@
     },
     "web-otomasyonlari": {
       "title": "Web Automation",
-      "tagline": "Hand repetitive work over to the system",
+      "tagline": "Systems that keep working for your business.",
       "intro": "We connect processes like forms, email, booking, payments and reporting, and take manual work off your plate. Your team spends time on the work itself, not the operations.",
       "points": [
         "Process analysis and automation design",
@@ -269,7 +268,7 @@
     },
     "crm": {
       "title": "CRM",
-      "tagline": "Keep every lead followed up",
+      "tagline": "Turn customer relationships into a manageable system.",
       "intro": "We move your customer relationships from scattered spreadsheets into a single system. We set up the sales funnel, follow-up steps and reports so no opportunity slips away.",
       "points": [
         "CRM setup and data migration",
@@ -279,7 +278,7 @@
     },
     "yapay-zeka": {
       "title": "Artificial Intelligence",
-      "tagline": "Integrate AI into your business",
+      "tagline": "Turn technology into your competitive edge.",
       "intro": "From content production to customer service, we adapt AI to the real needs of your business. Not an off-the-shelf tool, but a solution that fits your process.",
       "points": [
         "Needs analysis and solution design",
@@ -289,7 +288,7 @@
     },
     "sosyal-medya": {
       "title": "Social Media",
-      "tagline": "A consistent, planned voice that's yours",
+      "tagline": "Beyond being heard — make your brand's value felt.",
       "intro": "We run your social accounts end to end, from content planning to community management. Instead of chasing trends, we build your brand's own voice and amplify it steadily.",
       "points": [
         "Monthly content plan and calendar",
@@ -299,7 +298,7 @@
     },
     "reklam-filmi": {
       "title": "Commercial Film",
-      "tagline": "A cinematic story that tells your brand",
+      "tagline": "Tell your brand's story with the power of cinema.",
       "intro": "From concept to edit, we produce commercial films with our own directing crew. Script, shoot and post-production under one roof — no subcontractor chain, a consistent result.",
       "points": [
         "Concept and script development",
@@ -309,7 +308,7 @@
     },
     "video-cekimi": {
       "title": "Video Production",
-      "tagline": "Professional footage for every channel",
+      "tagline": "Turn viewer attention into a lasting brand perception.",
       "intro": "Promo, product, event or social; we shoot the video content you need with professional equipment. The crew on set is ours, the responsibility is single.",
       "points": [
         "Multi-camera professional shooting",
@@ -319,7 +318,7 @@
     },
     "fotograf-cekimi": {
       "title": "Photography",
-      "tagline": "Show your brand in the right frame",
+      "tagline": "Let your brand's quality show at first glance.",
       "intro": "We deliver product, location, corporate and event photography at studio quality. We compose and retouch every frame to fit your brand's visual language.",
       "points": [
         "Product and corporate shoots",
@@ -339,7 +338,7 @@
     },
     "reji-hizmeti": {
       "title": "Broadcast Direction",
-      "tagline": "Live streaming and multi-camera direction",
+      "tagline": "Full control of live production, in one team.",
       "intro": "We direct your events, launches and live streams with our own crew. Multi-camera setup, real-time editing and broadcast flow, all from a single source.",
       "points": [
         "Multi-camera direction setup",
@@ -384,13 +383,13 @@
     "intro": "Unlike a classic advertising agency, we exist to be the digital partner of the businesses we work with. Our core goal is to grow the brands beside us and turn that growth into real revenue.",
     "vision": {
       "label": "Vision",
-      "title": "When they grow, we grow.",
-      "body": "Our digital partners have to grow for us to grow. If a business is scaling because of us, it proves we're good at what we do. Their success is, directly, our success."
+      "title": "Our measure of success is the brands we grow with.",
+      "body": "Helping our partners become stronger, more valuable and more competitive brands in their industries, and making creative communication and technology part of sustainable growth."
     },
     "mission": {
       "label": "Mission",
-      "title": "The best work, quietly done.",
-      "body": "Running a brand's PR at its best means running our own PR at its best. We manage your digital presence so well that the results speak for us."
+      "title": "Let our results speak for us.",
+      "body": "Running every digital need a brand has under one shared strategy, using its resources efficiently and turning our work into measurable commercial value. Our strongest reference is the success of the brands we work with."
     },
     "quote": "“Who runs your digital operations? They're really good.”",
     "quoteCaption": "When a client is asked that and points to us — that's our greatest reference.",
@@ -447,38 +446,46 @@
   },
   "aboutPage": {
     "label": "About",
-    "heading": "We’re Media Crew. The “crew” in our name is no accident — this work isn’t done alone.",
-    "intro": "One brand needs to be told through a camera, another through a single Instagram post. Sometimes both. That’s exactly why we don’t split the work apart: idea, shoot, edit, design, ad management and social — all at the same table, with the same team.",
+    "heading": "We manage a brand's entire digital story.",
+    "intro": "Media Crew Production is an independent communication and production team that brings creative strategy, professional production, digital marketing and technology under one roof. We work on how brands look, how they are perceived, who they reach and how that communication turns into commercial value.",
     "do": {
       "title": "What we do",
-      "body": "We shoot commercials and promo videos. We run social accounts end to end, from content to comments. We set up ads on Meta and Google and track the budget so nothing is wasted. Brand identity, logo, corporate design — all in scope. From photography to drone footage, from websites to e-commerce infrastructure, we cover it."
+      "body": "From the first script of a commercial to social media strategy, from ad campaigns to web infrastructure, from live broadcasts to AI-powered automation, we run every process with an integrated approach. With our own production team and technical infrastructure we turn ideas into reality and back our creative decisions with data."
     },
     "how": {
-      "title": "How we work",
+      "title": "From idea to result, together.",
       "steps": [
         {
-          "lead": "First, we listen.",
-          "body": "Applying the same template to everyone would be easy — but it doesn’t work. A café and a construction firm don’t share the same goal or the same language. So we start from scratch: what do you sell, who do you sell it to, what can’t you get across?"
+          "lead": "Discovery and analysis.",
+          "body": "We analyse your brand, your industry, your competitors and your audience."
         },
         {
-          "lead": "Then we create.",
-          "body": "Fast, but never rushed."
+          "lead": "Strategy.",
+          "body": "We build a communication, production and advertising plan that fits your business goals."
         },
         {
-          "lead": "And we watch the numbers.",
-          "body": "We don’t call work that looks nice but brings no results “good work”. We tell you plainly what’s working and what isn’t."
+          "lead": "Production.",
+          "body": "We carry out professional shoots, design, software and content production."
+        },
+        {
+          "lead": "Publishing and management.",
+          "body": "We bring content and campaigns to your audience on the right channels."
+        },
+        {
+          "lead": "Measurement and growth.",
+          "body": "We analyse the results and refine our strategy based on the data."
         }
       ]
     },
     "why": {
       "title": "Why us",
       "reasons": [
-        "Because we’re not a team chasing a single trick.",
-        "Because when you message, you get an answer.",
-        "Because we want to like what comes out at the end, too."
+        "Because the whole process, from strategy to production and advertising to technology, sits with one team.",
+        "Because we back our creative decisions with data.",
+        "Because a brand's digital success is far more than the sum of separate efforts."
       ],
-      "closing": "If you have an idea, let’s talk while it’s still raw. That’s where the best work comes from.",
-      "cta": "Get in touch"
+      "closing": "We exist to build that whole. If you have an idea, let's talk while it's still raw.",
+      "cta": "Let's work together"
     }
   },
   "projectDetail": {

@@ -16,7 +16,6 @@ export const pathnames = {
   '/services/[slug]': { tr: '/hizmetlerimiz/[slug]', en: '/services/[slug]' },
   '/about': { tr: '/hakkimizda', en: '/about' },
   '/projects': { tr: '/projeler', en: '/projects' },
-  '/why-us': { tr: '/neden-biz', en: '/why-us' },
   '/projects/[slug]': { tr: '/projeler/[slug]', en: '/projects/[slug]' },
   '/blog': '/blog',
   '/blog/[slug]': '/blog/[slug]',

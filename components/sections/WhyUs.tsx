@@ -51,7 +51,7 @@ export function WhyUs({ label, title, items }: WhyUsProps) {
           <article
             key={item.key}
             data-why-card
-            className="group bg-void p-8 text-center transition-colors duration-500 hover:bg-abyss/40 md:p-12"
+            className="group bg-void p-8 text-center transition-colors duration-500 hover:bg-abyss/40 md:p-12 md:odd:last:col-span-2"
           >
             <h3 className="text-2xl font-medium tracking-tight text-light transition-colors duration-300 group-hover:text-neon md:text-3xl">
               {item.title}

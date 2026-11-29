@@ -14,6 +14,14 @@ const nextConfig: NextConfig = {
     // the workspace root as C:\Users\abayb; pin it to this project instead.
     root: import.meta.dirname,
   },
+  // The Neden Biz page was folded into Hakkımızda; keep old links and search
+  // results working.
+  async redirects() {
+    return [
+      { source: '/tr/neden-biz', destination: '/tr/hakkimizda', permanent: true },
+      { source: '/en/why-us', destination: '/en/about', permanent: true },
+    ];
+  },
   experimental: {
     // Route changes animate via the browser's View Transitions API, so the
     // blur runs on snapshots in the compositor rather than on live DOM.
