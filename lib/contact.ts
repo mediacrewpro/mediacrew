@@ -4,10 +4,10 @@
  * from here so the numbers and address never drift apart.
  */
 export const CONTACT = {
-  email: 'mediacrewpro@gmail.com',
+  email: 'info@mediacrewpro.com',
   phones: [{ display: '0535 068 55 57', e164: '+905350685557' }],
   instagram: {
-    handle: '@mediacrew.pro',
-    url: 'https://www.instagram.com/mediacrew.pro/',
+    handle: '@mediacrew.production',
+    url: 'https://www.instagram.com/mediacrew.production/',
   },
 } as const;
