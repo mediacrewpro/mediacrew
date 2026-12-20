@@ -131,6 +131,9 @@ function layerPicks(n: number): Record<LayerKey, number[]> {
  * the screen (around the opening spot, leaning right because the wall drifts
  * left). Order within each kind is kept.
  */
+const FRONT_OUT = 'Akademisyen Anne Hatay';
+const FRONT_IN = 'SYD BMW Özel Servis';
+
 export function featureReels(tiles: WallTile[]): WallTile[] {
   const n = tiles.length;
   const picks = layerPicks(n);
@@ -143,6 +146,11 @@ export function featureReels(tiles: WallTile[]): WallTile[] {
     .map((x) => x.slot);
   const order = [...picks.near, ...mid, ...picks.far];
   const reels = tiles.filter((t) => t.kind === 'video');
+  // Hand-picked swap: this brand leaves its front window for one that would
+  // otherwise sit out at the edge, and takes that brand's place instead.
+  const a = reels.findIndex((t) => t.brand === FRONT_OUT);
+  const b = reels.findIndex((t) => t.brand === FRONT_IN);
+  if (a >= 0 && b >= 0) [reels[a], reels[b]] = [reels[b], reels[a]];
   const designs = tiles.filter((t) => t.kind !== 'video');
   const out: WallTile[] = new Array(n);
   // Best slots first: three reels, then one design, over and over, until a
