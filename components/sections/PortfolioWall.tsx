@@ -126,10 +126,10 @@ function layerPicks(n: number): Record<LayerKey, number[]> {
 }
 
 /**
- * Hang reels where the eye lands: the big front windows first, then the mid
- * columns that pass through the middle of the screen (around the opening
- * spot, leaning right because the wall drifts left), with designs filling the
- * edges and the back. Order within each kind is kept.
+ * Put reels where the eye lands — three reels to every design — in the big
+ * front windows first, then the mid columns that pass through the middle of
+ * the screen (around the opening spot, leaning right because the wall drifts
+ * left). Order within each kind is kept.
  */
 export function featureReels(tiles: WallTile[]): WallTile[] {
   const n = tiles.length;
@@ -142,9 +142,16 @@ export function featureReels(tiles: WallTile[]): WallTile[] {
     .sort((a, b) => a.d - b.d || a.row - b.row)
     .map((x) => x.slot);
   const order = [...picks.near, ...mid, ...picks.far];
-  const queue = [...tiles.filter((t) => t.kind === 'video'), ...tiles.filter((t) => t.kind !== 'video')];
+  const reels = tiles.filter((t) => t.kind === 'video');
+  const designs = tiles.filter((t) => t.kind !== 'video');
   const out: WallTile[] = new Array(n);
-  order.forEach((slot, j) => (out[slot] = queue[j]));
+  // Best slots first: three reels, then one design, over and over, until a
+  // kind runs out; the rest take whatever is left.
+  order.forEach((slot, j) => {
+    const wantDesign = j % 4 === 3;
+    const pick = (wantDesign ? designs : reels).shift() ?? (wantDesign ? reels : designs).shift();
+    out[slot] = pick!;
+  });
   return out;
 }
 
