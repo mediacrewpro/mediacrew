@@ -126,6 +126,29 @@ function layerPicks(n: number): Record<LayerKey, number[]> {
 }
 
 /**
+ * Hang reels where the eye lands: the big front windows first, then the mid
+ * columns that pass through the middle of the screen (around the opening
+ * spot, leaning right because the wall drifts left), with designs filling the
+ * edges and the back. Order within each kind is kept.
+ */
+export function featureReels(tiles: WallTile[]): WallTile[] {
+  const n = tiles.length;
+  const picks = layerPicks(n);
+  const midDef = LAYERS.find((l) => l.key === 'mid')!;
+  const cols = Math.max(1, Math.ceil(picks.mid.length / midDef.rows));
+  const FOCUS = 215; // units from the wall's left edge: the middle of the screen at the start
+  const mid = picks.mid
+    .map((slot, r) => ({ slot, d: Math.abs(((r % cols) + 0.5) * midDef.cellW - FOCUS), row: Math.floor(r / cols) }))
+    .sort((a, b) => a.d - b.d || a.row - b.row)
+    .map((x) => x.slot);
+  const order = [...picks.near, ...mid, ...picks.far];
+  const queue = [...tiles.filter((t) => t.kind === 'video'), ...tiles.filter((t) => t.kind !== 'video')];
+  const out: WallTile[] = new Array(n);
+  order.forEach((slot, j) => (out[slot] = queue[j]));
+  return out;
+}
+
+/**
  * Wall geometry for a stage of D×O, exactly as the reference lays it out:
  * each layer is `rows` rows of cells, as many columns as it needs, at least a
  * screen plus a tile in each direction so it wraps unseen. Shared with the

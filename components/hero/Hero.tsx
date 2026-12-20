@@ -1,9 +1,10 @@
 'use client';
 
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { gsap, useGSAP } from '@/lib/gsap';
 import {
   PortfolioWall,
+  featureReels,
   wallGeometry,
   type WallLabels,
   type WallTile,
@@ -27,6 +28,8 @@ type HeroProps = {
 
 export function Hero({ question, wall }: HeroProps) {
   const root = useRef<HTMLDivElement>(null);
+  // Reels hang in front and through the middle; designs fill the edges.
+  const tiles = useMemo(() => featureReels(wall.tiles), [wall.tiles]);
 
   // Mobile frame-sequence plumbing. `drawFrameRef` is the bridge the scroll
   // timeline calls; `lastIdxRef` remembers the current frame across resizes.
@@ -140,7 +143,7 @@ export function Hero({ question, wall }: HeroProps) {
           // which is as long as it takes to carry every window past twice.
           const introPx = () => window.innerHeight * (desktop ? 4 : 2.4);
           const wallPx = () =>
-            wallGeometry(window.innerWidth, window.innerHeight, wall.tiles).scrollPx;
+            wallGeometry(window.innerWidth, window.innerHeight, tiles).scrollPx;
 
           const SCRUB_UNITS = 6;
           const Q_IN = SCRUB_UNITS;
@@ -312,7 +315,7 @@ export function Hero({ question, wall }: HeroProps) {
         className="pointer-events-none absolute inset-0 z-[15] opacity-0"
       >
         <PortfolioWall
-          tiles={wall.tiles}
+          tiles={tiles}
           name={wall.name}
           labels={wall.labels}
           active={wallLive}
