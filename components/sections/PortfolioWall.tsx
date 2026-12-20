@@ -117,13 +117,21 @@ const hash = (i: number) => {
 const edgeRamp = (f: number) =>
   f < EDGE ? -(((EDGE - f) / EDGE) ** 2) : f > 1 - EDGE ? ((f - (1 - EDGE)) / EDGE) ** 2 : 0;
 
-/** Which windows hang in which layer, in hanging order — as the reference. */
+/** Front and back window counts; the rest hang in the middle layer. */
+const NEAR_N = 6;
+const FAR_N = 10;
+/** Which windows hang in which layer, in hanging order. */
 function layerPicks(n: number): Record<LayerKey, number[]> {
-  const near = [3, 1].filter((i) => i < n);
-  const far = n >= 8 ? [n - 1, n - 2, n - 4, n - 3].filter((i) => i >= 0 && !near.includes(i)) : [];
+  const near = Array.from({ length: Math.min(NEAR_N, Math.floor(n / 6)) }, (_, i) => i);
+  const far = Array.from({ length: Math.min(FAR_N, Math.floor(n / 6)) }, (_, i) => n - 1 - i).filter(
+    (i) => !near.includes(i),
+  );
   const mid = Array.from({ length: n }, (_, i) => i).filter((i) => !near.includes(i) && !far.includes(i));
   return { far, mid, near };
 }
+
+const FRONT_OUT = 'Akademisyen Anne Hatay';
+const FRONT_IN = 'SYD BMW Özel Servis';
 
 /**
  * Put reels where the eye lands — three reels to every design — in the big
@@ -131,14 +139,13 @@ function layerPicks(n: number): Record<LayerKey, number[]> {
  * the screen (around the opening spot, leaning right because the wall drifts
  * left). Order within each kind is kept.
  */
-const FRONT_OUT = 'Akademisyen Anne Hatay';
-const FRONT_IN = 'SYD BMW Özel Servis';
 
 export function featureReels(tiles: WallTile[]): WallTile[] {
   const n = tiles.length;
   const picks = layerPicks(n);
   const midDef = LAYERS.find((l) => l.key === 'mid')!;
-  const cols = Math.max(1, Math.ceil(picks.mid.length / midDef.rows));
+  // Column count on a typical desktop screen; only used to rank the slots.
+  const cols = wallGeometry(1600, 900, tiles).layers.find((l) => l.key === 'mid')!.cols;
   const FOCUS = 215; // units from the wall's left edge: the middle of the screen at the start
   const mid = picks.mid
     .map((slot, r) => ({ slot, d: Math.abs(((r % cols) + 0.5) * midDef.cellW - FOCUS), row: Math.floor(r / cols) }))
@@ -156,7 +163,9 @@ export function featureReels(tiles: WallTile[]): WallTile[] {
   // Best slots first: three reels, then one design, over and over, until a
   // kind runs out; the rest take whatever is left.
   order.forEach((slot, j) => {
-    const wantDesign = j % 4 === 3;
+    // Front windows are all reels; from there on, every fourth is a design.
+    const m = j - picks.near.length;
+    const wantDesign = m >= 0 && m % 4 === 3;
     const pick = (wantDesign ? designs : reels).shift() ?? (wantDesign ? reels : designs).shift();
     out[slot] = pick!;
   });
@@ -164,17 +173,25 @@ export function featureReels(tiles: WallTile[]): WallTile[] {
 }
 
 /**
- * Wall geometry for a stage of D×O, exactly as the reference lays it out:
- * each layer is `rows` rows of cells, as many columns as it needs, at least a
- * screen plus a tile in each direction so it wraps unseen. Shared with the
- * hero so its scroll length matches the wall.
+ * Wall geometry for a stage of D×O. Cells are the reference's size, but each
+ * layer is stacked tall enough that scrolling the whole section never brings
+ * a window round a second time: every window is seen once on the way down.
+ * Shared with the hero so its scroll length matches the wall.
  */
 export function wallGeometry(D: number, O: number, tiles: WallTile[]) {
   const k = Math.min(O, D * 1.25) / 100;
   const picks = layerPicks(tiles.length);
+  // Scrolling the section moves the wall up, as the reference's mouse wheel
+  // does (0.8 px of wall per px scrolled); sideways travel is the cursor's.
+  const scrollPx = SCROLL_VH * O;
+  const travelY = scrollPx * WHEEL;
   const layers = LAYERS.map((l) => {
     const n = picks[l.key].length;
-    const cols = Math.max(1, Math.ceil(n / l.rows));
+    // Height the layer travels past the screen, plus room for the idle drift.
+    const need = l.speed * (travelY + 0.35 * O) + O + 78 * k;
+    const want = Math.max(l.rows, Math.ceil(need / (l.cellH * k)));
+    const cols = Math.max(1, Math.ceil(n / want));
+    const rows = Math.max(1, Math.ceil(n / cols));
     let mw = 0;
     let mh = 0;
     picks[l.key].forEach((ti, r) => {
@@ -185,14 +202,12 @@ export function wallGeometry(D: number, O: number, tiles: WallTile[]) {
     return {
       key: l.key,
       cols,
+      rows,
       W: Math.max(cols * l.cellW * k, D + mw + 8 * k),
-      H: Math.max(l.rows * l.cellH * k, O + mh + 8 * k),
+      H: Math.max(rows * l.cellH * k, need, O + mh + 8 * k),
     };
   });
-  // Scrolling the section moves the wall up, as the reference's mouse wheel
-  // does (0.8 px of wall per px scrolled); sideways travel is the cursor's.
-  const scrollPx = SCROLL_VH * O;
-  return { k, layers, travelY: scrollPx * WHEEL, scrollPx };
+  return { k, layers, travelY, scrollPx };
 }
 
 type Layer = LayerDef & { W: number; H: number; tiles: Rt[] };
@@ -346,7 +361,7 @@ export function PortfolioWall({ tiles, name, labels, active, primed = true, scro
         l.H = g.H;
         if (!l.tiles.length) continue;
         const cw = l.W / g.cols;
-        const ch = l.H / l.rows;
+        const ch = l.H / g.rows;
         l.tiles.forEach((t, r) => {
           t.h = l.v[r % l.v.length] * k;
           t.w = t.h * t.ar;
