@@ -73,6 +73,19 @@ export function Footer({
             </svg>
             {CONTACT.instagram.handle}
           </a>
+
+          <a
+            href={CONTACT.maps.url}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-2 text-sm text-void/70 transition-colors duration-300 hover:text-petrol md:text-base"
+          >
+            <svg aria-hidden viewBox="0 0 24 24" className="h-4 w-4 shrink-0" fill="none" stroke="currentColor" strokeWidth="1.6">
+              <path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z" />
+              <circle cx="12" cy="9.5" r="2.5" />
+            </svg>
+            {CONTACT.address.display}
+          </a>
         </div>
 
         {/* Page links */}

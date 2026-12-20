@@ -129,6 +129,19 @@ export default async function ContactPage({
             {CONTACT.instagram.handle}
           </a>
         </div>
+
+        {/* Address — opens the Google Business Profile on Maps */}
+        <div className="sm:col-span-3">
+          <p className="font-mono text-label text-teal">{t('addressLabel')}</p>
+          <a
+            href={CONTACT.maps.url}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mt-3 inline-block text-base text-void transition-colors duration-300 hover:text-teal md:text-lg"
+          >
+            {CONTACT.address.display}
+          </a>
+        </div>
       </div>
     </main>
   );

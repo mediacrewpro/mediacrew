@@ -154,7 +154,8 @@
       "body": "Bu formun gönderim altyapısı kurulmadı — mesajınız kimseye ulaşmaz. Şimdilik lütfen doğrudan e-posta gönderin."
     },
     "phoneLabel": "Telefon",
-    "socialLabel": "Sosyal medya"
+    "socialLabel": "Sosyal medya",
+    "addressLabel": "Adres"
   },
   "servicesPage": {
     "label": "HİZMETLERİMİZ",

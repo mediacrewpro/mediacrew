@@ -154,7 +154,8 @@
       "body": "No submission backend has been set up — your message would not reach anyone. Please email us directly for now."
     },
     "phoneLabel": "Phone",
-    "socialLabel": "Social"
+    "socialLabel": "Social",
+    "addressLabel": "Address"
   },
   "servicesPage": {
     "label": "SERVICES",
