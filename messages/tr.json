@@ -110,7 +110,20 @@
       "cta": "Birlikte çalışalım",
       "mailLabel": "E-posta"
     },
-    "scrollHint": "Aşağı Kaydır"
+    "scrollHint": "Aşağı Kaydır",
+    "wall": {
+      "graphic": "Grafik Tasarım",
+      "video": "Reels",
+      "close": "Kapat",
+      "prev": "Önceki",
+      "next": "Sonraki",
+      "hint": "Sürükle ve keşfet",
+      "nav": "Duvardaki konumun. Bir kareye tıklayıp oraya git.",
+      "contact": "İletişime Geç",
+      "sound": "Ses",
+      "on": "Açık",
+      "off": "Kapalı"
+    }
   },
   "footer": {
     "rights": "Tüm hakları saklıdır.",

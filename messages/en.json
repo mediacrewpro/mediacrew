@@ -110,7 +110,20 @@
       "cta": "Let's work together",
       "mailLabel": "Email"
     },
-    "scrollHint": "Scroll Down"
+    "scrollHint": "Scroll Down",
+    "wall": {
+      "graphic": "Graphic Design",
+      "video": "Reels",
+      "close": "Close",
+      "prev": "Previous",
+      "next": "Next",
+      "hint": "Drag to explore",
+      "nav": "Where you are on the wall. Click a cell to go there.",
+      "contact": "Get in touch",
+      "sound": "Sound",
+      "on": "On",
+      "off": "Off"
+    }
   },
   "footer": {
     "rights": "All rights reserved.",
