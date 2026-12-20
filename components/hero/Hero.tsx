@@ -299,13 +299,15 @@ export function Hero({ question, wall }: HeroProps) {
       </div>
 
       {/* Scene 2 — the question, over the video's final frame. */}
-      <div className="pointer-events-none absolute inset-0 z-20 flex items-center justify-center px-8">
-        <h2
+      <div className="pointer-events-none absolute inset-0 z-20 flex items-center justify-center px-6">
+        {/* One calm line, sized to the screen width so it never wraps; it is
+            also the home page's main heading. */}
+        <h1
           data-question-text
-          className="text-hero max-w-[16ch] text-center text-light opacity-0"
+          className="whitespace-nowrap text-center font-semibold leading-[1.15] tracking-[-0.01em] text-light opacity-0 [font-size:min(5.4vw,5.5rem)]"
         >
           {question}
-        </h2>
+        </h1>
       </div>
 
       {/* Scene 3 — the portfolio wall. Above the faded video so it can be
